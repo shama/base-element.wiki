@@ -47,3 +47,5 @@ Now you can create and render your element with:
 var grizzly = new Bear(document.body)
 grizzly.render('grizzly')
 ```
+
+Which will create a `<div class="bear">Im a grizzly!</div>` element in your `document.body`.
