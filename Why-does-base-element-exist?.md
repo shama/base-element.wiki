@@ -1,5 +1,3 @@
-This page outlines the architecture goals of `base-element` and why it exists.
-
 ## Problem
 
 Most DOM rendering tools/libraries/frameworks all require the end user to use their framework in order to render elements created using their framework.
