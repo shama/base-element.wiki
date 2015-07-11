@@ -8,11 +8,14 @@ For example, we used `FrameWorkX@1.0.0` to create a bunch of elements. Each of t
 
 ```js
 var FrameWorkX = require('frameworkx')
-var Fieldset = require('x-fieldset')
-var MyButton = require('x-my-button')
-var MyInput = require('x-my-input')
+var fieldset = require('x-fieldset')
+var myButton = require('x-my-button')
+var myInput = require('x-my-input')
 
-var elements = Fieldset([MyInput('Enter your name'), MyButton('Submit')])
+var elements = fieldset.render([
+  myInput.render('Enter your name'),
+  myButton.render('Submit')
+])
 FrameWorkX.render(elements, document.body)
 ```
 
@@ -33,3 +36,16 @@ If each element can render itself independently, then a framework or rendering l
 Every element created with `base-element` can run standalone. So over time as you create elements and `base-element` gets updated, you can iteratively choose to upgrade. Old elements will run in tandem with new elements. No upgrades are forced.
 
 By not breaking existing elements, we create a much more stable element ecosystem.
+
+Here is the same example with `base-element`:
+
+```js
+var fieldset = require('x-fieldset')(document.body)
+var mybutton = require('x-my-button')()
+var myinput = require('x-my-input')()
+
+fieldset.render([
+  myinput.render('Enter your name'),
+  mybutton.render('Submit')
+])
+```
