@@ -37,7 +37,7 @@ Every element created with `base-element` can run standalone. So over time as yo
 
 By not breaking existing elements, we create a much more stable element ecosystem.
 
-Here is the same example with `base-element`:
+Here is the same example with elements created using `base-element`:
 
 ```js
 var fieldset = require('x-fieldset')(document.body)
